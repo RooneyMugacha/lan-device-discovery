@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+senv/
+.env
+.env.*
+!.env.example
+*.json
